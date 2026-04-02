@@ -1,4 +1,7 @@
 # TechGears Catalog UI 📦
+Nama: Handika wanggara
+Nim: 243303621801 Sistem Informasi
+
 Project praktikum Minggu 3 - Flexbox Mastery.
 
 ## 📸 Preview
