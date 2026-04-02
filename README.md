@@ -13,4 +13,4 @@ Project praktikum Minggu 3 - Flexbox Mastery.
 - Modern Dark UI Theme
 
 ## 🔗 Live Preview
-[](https://snack.expo.dev/@handika_14/handika)
+[](https://snack.expo.dev/@handika_14/brave-orange-pretzel)
